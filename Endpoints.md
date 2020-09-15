@@ -2,8 +2,29 @@ Find here the current progress of endpoints:
 
 ## /authorization
 
-## /account
-* POST (CREATION)
+# /account
+#### In-Progress
+## POST
+
+### Summary of Function
+Handles the creation of the user in the database
+<br />
+
+## Request
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+fname | User's First Name | string | yes | NULL
+lname | User's Last Name | string | yes | NULL
+email | User's Email | string | yes | NULL
+token | User oauth token | string | yes | NULL
+<br />
+
+## Response
+#### HTTP Response codes
+200,400
+<br />
+
+---
 * GET (FETCH)
 * PUT (CHANGE)
 * DELETE (DELETE)
