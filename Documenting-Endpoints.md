@@ -6,20 +6,21 @@ Template for documenting a REST API endpoint in the server:
 
 ### Summary of Function
 Put a summary of what the function does here!
+<br />
 
 ## Request
 Name | Desc | Type | Required | Default
 --- | --- | --- | --- | --- |
 var | Description of Var | string | no | Description!
-
+<br />
 
 ## Response
-
 #### HTTP Response codes
 200/400/404/500/ETC.
 
 Name | Desc | Type | Required | Default
 --- | --- | --- | --- | --- |
 var | Description of Var | string | no | Description!
+<br />
 
 ---
