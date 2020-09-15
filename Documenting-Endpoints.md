@@ -1,4 +1,4 @@
-Template for documenting a REST API endpoint in the server:
+Template for documenting a REST API endpoint in the server. Feel free to copy below for documentation:
 # Example Function
 #### Done/In-Progress/Not-Started
 ## GET/POST/PUT/DELETE
