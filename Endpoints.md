@@ -8,3 +8,6 @@ Find here the current progress of endpoints:
 * PUT (CHANGE)
 * DELETE (DELETE)
 
+## /profile
+* GET (FETCH)
+* PUT (EDIT)
