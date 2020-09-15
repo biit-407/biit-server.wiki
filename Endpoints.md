@@ -15,8 +15,15 @@ Find here the current progress of endpoints:
 ## /community
 * POST (CREATION)
 * GET (FETCH)
+ * RETURNS: users in community, description, code of conduct
 * PUT (CHANGE)
 * DELETE (DELETE)
+
+## /community/<community_id>/join
+* POST (JOIN)
+
+## /community/<community_id>/leave
+* POST (LEAVE)
 
 ## /profile
 * GET (FETCH)
