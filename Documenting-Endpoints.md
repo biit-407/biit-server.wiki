@@ -2,7 +2,7 @@ Template for documenting a REST API endpoint in the server:
 # Example Function
 #### Done/In-Progress/Not-Started
 ## GET/POST/PUT/DELETE
-#### /path/to/action
+#### /path/to/function
 
 ### Summary of Function
 Put a summary of what the function does here!
