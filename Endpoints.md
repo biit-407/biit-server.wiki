@@ -8,7 +8,7 @@ Find here the current progress of endpoints:
 * PUT (CHANGE)
 * DELETE (DELETE)
 
-## /ban
+## /ban (REQUIRES AUTH)
 * POST (HAN BAMMER)
 * PUT (REMOVE BAN)
 
@@ -16,7 +16,7 @@ Find here the current progress of endpoints:
 * POST (CREATION)
 * GET (FETCH)
  * RETURNS: users in community, description, code of conduct
-* PUT (CHANGE)
+* PUT (CHANGE) (REQUIRES AUTH)
 * DELETE (DELETE)
 
 ## /community/<community_id>/join
