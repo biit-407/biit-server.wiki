@@ -1,6 +1,6 @@
 Template for documenting a REST API endpoint in the server:
 # Example Function
-
+#### Done/In-Progress/Not-Started
 ## GET/POST/PUT/DELETE
 #### /path/to/action
 
