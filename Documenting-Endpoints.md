@@ -1,5 +1,5 @@
 Template for documenting a REST API endpoint in the server:
-# Function Name
+# Example Function
 
 ## GET/POST/PUT/DELETE
 #### /path/to/action
