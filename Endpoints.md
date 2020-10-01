@@ -45,7 +45,3 @@ token | User oauth token | string | yes | NULL
 
 ## /community/<community_id>/leave
 * POST (LEAVE)
-
-## /profile
-* GET (FETCH)
-* PUT (EDIT)
