@@ -48,3 +48,16 @@ This page goes over how to use database.py, the database access library on the b
   * id (str, int): The id of the document you want to delete(email for us).
 * Returns:
   * True
+
+# Example usage
+```Python
+from database import Database
+
+def delete_account(email: str):
+    account_db = Database("accounts")
+    try:
+        account_db.delete(email)
+        return http200("Account deleted")
+    except:
+        return http400("Error in account deletion")
+```
