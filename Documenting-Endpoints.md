@@ -15,10 +15,10 @@ var | Description of Var | string | no | Description!
 ### Response
 #### HTTP Response codes
 200/400/404/500/ETC.
-
 Name | Desc | Type | Required | Default
 --- | --- | --- | --- | --- |
 var | Description of Var | string | no | Description!
+
 <br />
 
 ---
