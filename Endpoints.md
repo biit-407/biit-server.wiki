@@ -1,9 +1,7 @@
 Find here the current progress of endpoints:
 
-## /authorization
-
 # /account
-#### In-Progress
+#### Done
 ## POST
 
 ### Summary of Function
@@ -24,10 +22,62 @@ token | User oauth token | string | yes | NULL
 200,400
 <br />
 
+## GET
+
+### Summary of Function
+Handles the Retrieval of User information
+<br />
+
+## Request
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+email | User's Email | string | yes | NULL
+token | User oauth token | string | yes | NULL
+<br />
+
+## Response
+#### HTTP Response codes
+200,400
+<br />
 ---
-* GET (FETCH)
-* PUT (CHANGE)
-* DELETE (DELETE)
+
+## PUT
+
+### Summary of Function
+Handles the update of the user in the database
+<br />
+
+## Request
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+email | User's Email | string | yes | NULL
+token | User oauth token | string | yes | NULL
+updateFields| fields to be changed | dict| yes | NULL
+
+<br />
+
+## Response
+#### HTTP Response codes
+200,400
+<br />
+
+## DELETE
+
+### Summary of Function
+Handles the delete of the user in the database
+<br />
+
+## Request
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+email | User's Email | string | yes | NULL
+token | User oauth token | string | yes | NULL
+<br />
+
+## Response
+#### HTTP Response codes
+200,400
+<br />
 
 ## /ban (REQUIRES AUTH)
 * POST (HAN BAMMER)
