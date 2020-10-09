@@ -5,7 +5,9 @@ To add an endpoint you must do the following:
 EXAMPLE:
 
 `    @app.route("/account", methods=["POST", "GET", "PUT", "DELETE"])`
+
     `def account_route():`
+
         `if request.method == "POST":`
             `return account_post(request)`
 
