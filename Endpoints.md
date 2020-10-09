@@ -19,7 +19,13 @@ token | User oauth token | string | yes | NULL
 
 ### Response
 #### HTTP Response codes
-200,400
+200
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+fname| Last name of user | string | yes 
+lname| First name of user | string | yes 
+email| Email of user | string | yes 
+400
 <br />
 
 ## GET
@@ -37,14 +43,16 @@ token | User oauth token | string | yes | NULL
 
 ### Response
 #### HTTP Response codes
+200,400
 200 
-Name | Desc | Type | Required | Default
+Name | Desc | Type | Required 
 --- | --- | --- | --- | --- |
 fname| Last name of user | string | yes 
 lname| First name of user | string | yes 
-Email| Email of user | string | yes 
+email| Email of user | string | yes |
 
-400
+
+
 <br />
 ---
 
