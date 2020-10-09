@@ -8,7 +8,7 @@ Find here the current progress of endpoints:
 Handles the creation of the user in the database
 <br />
 
-## Request
+### Request
 Name | Desc | Type | Required | Default
 --- | --- | --- | --- | --- |
 fname | User's First Name | string | yes | NULL
@@ -17,7 +17,7 @@ email | User's Email | string | yes | NULL
 token | User oauth token | string | yes | NULL
 <br />
 
-## Response
+### Response
 #### HTTP Response codes
 200,400
 <br />
@@ -28,14 +28,14 @@ token | User oauth token | string | yes | NULL
 Handles the Retrieval of User information
 <br />
 
-## Request
+### Request
 Name | Desc | Type | Required | Default
 --- | --- | --- | --- | --- |
 email | User's Email | string | yes | NULL
 token | User oauth token | string | yes | NULL
 <br />
 
-## Response
+### Response
 #### HTTP Response codes
 200,400
 <br />
@@ -47,7 +47,7 @@ token | User oauth token | string | yes | NULL
 Handles the update of the user in the database
 <br />
 
-## Request
+### Request
 Name | Desc | Type | Required | Default
 --- | --- | --- | --- | --- |
 email | User's Email | string | yes | NULL
@@ -56,7 +56,7 @@ updateFields| fields to be changed | dict| yes | NULL
 
 <br />
 
-## Response
+### Response
 #### HTTP Response codes
 200,400
 <br />
@@ -67,14 +67,14 @@ updateFields| fields to be changed | dict| yes | NULL
 Handles the delete of the user in the database
 <br />
 
-## Request
+### Request
 Name | Desc | Type | Required | Default
 --- | --- | --- | --- | --- |
 email | User's Email | string | yes | NULL
 token | User oauth token | string | yes | NULL
 <br />
 
-## Response
+### Response
 #### HTTP Response codes
 200,400
 <br />
