@@ -3,6 +3,7 @@ To add an endpoint you must do the following:
 - Navigate to biit_server\app.py
 - In app.py there are good examples of routes like account
 EXAMPLE:
+
 `@app.route("/account", methods=["POST", "GET", "PUT", "DELETE"])
     def account_route():
         if request.method == "POST":
