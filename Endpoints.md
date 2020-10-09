@@ -37,7 +37,14 @@ token | User oauth token | string | yes | NULL
 
 ### Response
 #### HTTP Response codes
-200,400
+200 
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+fname| Last name of user | string | yes 
+lname| First name of user | string | yes 
+Email| Email of user | string | yes 
+
+400
 <br />
 ---
 
@@ -80,7 +87,26 @@ token | User oauth token | string | yes | NULL
 <br />
 
 ## /ban (REQUIRES AUTH)
-* POST (HAN BAMMER)
+## POST
+
+### Summary of Function
+Bans a user from a given community
+<br />
+
+### Request
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+banner | Banning User | string | yes | NULL
+bannee| User to be banned | string | yes | NULL
+community| Name of Community | string | yes | NULL
+token| User token | string | yes | NULL
+
+<br />
+
+### Response
+#### HTTP Response codes
+200,400
+<br />
 * PUT (REMOVE BAN)
 
 ## /community
