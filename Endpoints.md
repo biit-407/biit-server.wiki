@@ -44,12 +44,12 @@ token | User oauth token | string | yes | NULL
 ### Response
 #### HTTP Response codes
 200,400
-200 
-Name | Desc | Type | Required 
+200
+Name | Desc | Type | Required | Default
 --- | --- | --- | --- | --- |
 fname| Last name of user | string | yes 
 lname| First name of user | string | yes 
-email| Email of user | string | yes |
+email| Email of user | string | yes 
 <br />
 ---
 
@@ -66,6 +66,15 @@ email | User's Email | string | yes | NULL
 token | User oauth token | string | yes | NULL
 updateFields| fields to be changed | dict| yes | NULL
 
+Possible Fields in updateFields
+*          "age": Users Age
+*         "agePref": Age Preference
+*  "covid": None, mask, gloves, social distancing, other
+*         "fname": Users first name
+*         "lname": Users last name
+*         "meetType": The type of meetup, Virtual or in-person
+*         "opt-in": To be opt-in or out of meetups
+*         "schedule": Avalibility schedule
 <br />
 
 ### Response
