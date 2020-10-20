@@ -67,9 +67,9 @@ token | User oauth token | string | yes | NULL
 updateFields| fields to be changed | dict| yes | NULL
 
 Possible Fields in updateFields
-*          "age": Users Age
+*         "age": Users Age
 *         "agePref": Age Preference
-*  "covid": None, mask, gloves, social distancing, other
+*         "covid": None, mask, gloves, social distancing, other
 *         "fname": Users first name
 *         "lname": Users last name
 *         "meetType": The type of meetup, Virtual or in-person
