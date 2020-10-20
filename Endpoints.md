@@ -85,7 +85,7 @@ Name | Desc | Type | Required
 --- | --- | --- | --- | --- |
 fname| Last name of user | string | yes 
 lname| First name of user | string | yes 
-email| Email of user | string | yes |
+email| Email of user | string | yes 
 <br />
 
 ## DELETE
