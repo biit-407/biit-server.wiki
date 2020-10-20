@@ -20,6 +20,7 @@ token | User oauth token | string | yes | NULL
 ### Response
 #### HTTP Response codes
 200,400
+<br />
 200
 Name | Desc | Type | Required | Default
 --- | --- | --- | --- | --- |
@@ -44,12 +45,13 @@ token | User oauth token | string | yes | NULL
 ### Response
 #### HTTP Response codes
 200,400
+<br />
 200
 Name | Desc | Type | Required | Default
 --- | --- | --- | --- | --- |
-fname| Last name of user | string | yes 
-lname| First name of user | string | yes 
-email| Email of user | string | yes 
+fname| Last name of user | string | yes |
+lname| First name of user | string | yes |
+email| Email of user | string | yes |
 <br />
 ---
 
@@ -80,9 +82,9 @@ Possible Fields in updateFields
 ### Response
 #### HTTP Response codes
 200,400
+<br />
 200
-
-Name | Desc | Type | Required 
+Name | Desc | Type | Required | Default
 --- | --- | --- | --- | --- |
 fname| Last name of user | string | yes 
 lname| First name of user | string | yes 
@@ -172,8 +174,8 @@ token| User token | string | yes | NULL
 ### Response
 #### HTTP Response codes
 200,400
+<br />
 200
-### Request
 Name | Desc | Type | Required | Default
 --- | --- | --- | --- | --- |
 name | community name | string | yes | NULL
@@ -184,6 +186,7 @@ mpm| Members per Meetup | int| yes | NULL
 meettype| Meeting Type | string | yes | NULL
 token| User token | string | yes | NULL
 <br />
+
 ## GET
 
 ### Summary of Function
@@ -214,7 +217,6 @@ meettype| Meeting Type | string | yes | NULL
 token| User token | string | yes | NULL
 <br />
 
-<br />
 ## PUT
 
 ### Summary of Function
@@ -246,6 +248,7 @@ mpm| Members per Meetup | int| yes | NULL
 meettype| Meeting Type | string | yes | NULL
 token| User token | string | yes | NULL
 <br />
+
 ## DELETE
 
 ### Summary of Function
@@ -303,7 +306,7 @@ token| User token | string | yes | NULL
 200,400
 <br />
 
-##/profile
+## /profile
 ## POST
 
 ### Summary of Function
