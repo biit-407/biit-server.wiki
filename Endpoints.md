@@ -351,3 +351,87 @@ Name | Desc | Type | Required | Default
 --- | --- | --- | --- | --- |
 data| File in base64 | string | yes | NULL
 <br />
+
+### /meetup/<id>/accept
+## PUT
+
+### Summary of Function
+Marks the user as accepted in the DB
+<br />
+### Request
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+email | user email | string | yes | NULL
+token| User token | string | yes | NULL
+
+<br />
+
+### Response
+#### HTTP Response codes
+200,400
+Within data:
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+timestamp| Time for the meeting | string | yes | NULL
+location| Where the meeting takes place | string | yes | NULL
+meettype| How the meeting will happen | string | yes | NULL
+user_list| Who is in the meeitng and if they accepted | string | yes | NULL
+duration| how long the meeting lasts | string | yes | NULL
+
+<br />
+## /meetup/<id>/decline
+## PUT
+
+### Summary of Function
+Marks the user as declined in the DB
+<br />
+### Request
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+email | user email | string | yes | NULL
+token| User token | string | yes | NULL
+
+<br />
+
+### Response
+#### HTTP Response codes
+200,400
+Within data:
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+timestamp| Time for the meeting | string | yes | NULL
+location| Where the meeting takes place | string | yes | NULL
+meettype| How the meeting will happen | string | yes | NULL
+user_list| Who is in the meeitng and if they accepted | string | yes | NULL
+duration| how long the meeting lasts | string | yes | NULL
+
+<br />
+
+## /meetup/<id>/venue
+## PUT
+
+### Summary of Function
+Updates the venue of a given meeting
+<br />
+### Request
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+email | user email | string | yes | NULL
+token| User token | string | yes | NULL
+venues| Contains up to 3 venues a user has chosen| list| yes | NULL
+
+<br />
+
+### Response
+#### HTTP Response codes
+200,400
+Within data:
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+timestamp| Time for the meeting | string | yes | NULL
+location| Where the meeting takes place | string | yes | NULL
+meettype| How the meeting will happen | string | yes | NULL
+user_list| Who is in the meeitng and if they accepted | string | yes | NULL
+duration| how long the meeting lasts | string | yes | NULL
+
+<br />
