@@ -2,7 +2,7 @@
 
 "age": (INT) Age of the user
 
-"agePref": (String) Age range of preference
+"agePref": (Tuple(INT,INT)) Age range of preference
 
 "covid": (String) Preference on covid gear for the meeting i.e. mask, no mask
 
