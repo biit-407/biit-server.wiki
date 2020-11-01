@@ -435,3 +435,62 @@ user_list| Who is in the meeitng and if they accepted | string | yes | NULL
 duration| how long the meeting lasts | string | yes | NULL
 
 <br />
+## /meetup/<id>/decline
+## PUT
+
+### Summary of Function
+Marks the user as declined in the DB
+<br />
+### Request
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+email | user email | string | yes | NULL
+token| User token | string | yes | NULL
+
+<br />
+
+### Response
+#### HTTP Response codes
+200,400
+Within data:
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+timestamp| Time for the meeting | string | yes | NULL
+location| Where the meeting takes place | string | yes | NULL
+meettype| How the meeting will happen | string | yes | NULL
+user_list| Who is in the meeitng and if they accepted | string | yes | NULL
+duration| how long the meeting lasts | string | yes | NULL
+
+<br />
+
+## /meeting
+## POST
+
+### Summary of Function
+Creates a meeting
+<br />
+### Request
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+timestamp | When the meeting will take place | string | yes | NULL
+token | User token | string | yes | NULL
+location | Where the meeting will take place| string| yes | NULL
+meettype | How the meeting will take place| string| yes | NULL
+duration | How long the meeting will go for | int| yes | NULL
+user_list | Who is in the meeting {email(str) : bool}| JS object| yes | NULL
+
+<br />
+
+### Response
+#### HTTP Response codes
+200,400
+Within data:
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+timestamp| Time for the meeting | string | yes | NULL
+location| Where the meeting takes place | string | yes | NULL
+meettype| How the meeting will happen | string | yes | NULL
+user_list| Who is in the meeitng and if they accepted | string | yes | NULL
+duration| how long the meeting lasts | string | yes | NULL
+
+<br />
