@@ -510,6 +510,7 @@ id| random 64bit string that describes the meeting| JS object| yes | NULL
 token | User token | string | yes | NULL
 
 <br />
+
 ### Response
 #### HTTP Response codes
 200,400
