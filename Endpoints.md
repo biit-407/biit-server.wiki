@@ -524,7 +524,8 @@ duration| how long the meeting lasts | string | yes | NULL
 id| random 64bit string that describes the meeting| JS object| yes | NULL
 
 <br />
-## /meeting/<user_id>
+
+## /meeting/[user_id]
 ## GET
 
 ### Summary of Function
