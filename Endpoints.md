@@ -460,6 +460,7 @@ location| Where the meeting takes place | string | yes | NULL
 meettype| How the meeting will happen | string | yes | NULL
 user_list| Who is in the meeitng and if they accepted | string | yes | NULL
 duration| how long the meeting lasts | string | yes | NULL
+id| random 64bit string that describes the meeting| JS object| yes | NULL
 
 <br />
 
@@ -492,5 +493,35 @@ location| Where the meeting takes place | string | yes | NULL
 meettype| How the meeting will happen | string | yes | NULL
 user_list| Who is in the meeitng and if they accepted | string | yes | NULL
 duration| how long the meeting lasts | string | yes | NULL
+id| random 64bit string that describes the meeting| JS object| yes | NULL
+
+<br />
+
+## /meeting
+## GET
+
+### Summary of Function
+Creates a meeting
+<br />
+### Request
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+id| random 64bit string that describes the meeting| JS object| yes | NULL
+token | User token | string | yes | NULL
+
+<br />
+
+### Response
+#### HTTP Response codes
+200,400
+Within data:
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+timestamp| Time for the meeting | string | yes | NULL
+location| Where the meeting takes place | string | yes | NULL
+meettype| How the meeting will happen | string | yes | NULL
+user_list| Who is in the meeitng and if they accepted | string | yes | NULL
+duration| how long the meeting lasts | string | yes | NULL
+id| random 64bit string that describes the meeting| JS object| yes | NULL
 
 <br />
