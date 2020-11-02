@@ -612,3 +612,55 @@ duration| how long the meeting lasts | string | yes | NULL
 id| random 64bit string that describes the meeting| JS object| yes | NULL
 
 <br />
+
+## /rating
+## GET
+
+### Summary of Function
+Gets a rating associated with the meeting id.
+<br />
+### Request
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+meeting_id| the 64-bit string associated with the meeting to be rated | string | yes | NULL
+token | User token | string | yes | NULL
+
+<br />
+
+### Response
+#### HTTP Response codes
+200,400
+Within data is a js object containing the following
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+meeting_id| the 64-bit string associated with the meeting to be rated | string | yes | NULL
+rating_id| a dictionary of users and their rating | JSON object | yes | NULL
+
+<br />
+
+## /rating
+## POST
+
+### Summary of Function
+Gets a rating associated with the meeting id.
+<br />
+### Request
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+meeting_id| the 64-bit string associated with the meeting to be rated | string | yes | NULL
+user| the user's email | string | yes | NULL
+rating| the **_integer_** rating of the meeting| int | yes | NULL
+token | User token | string | yes | NULL
+
+<br />
+
+### Response
+#### HTTP Response codes
+200,400
+Within data is a JS object containing the following
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+meeting_id| the 64-bit string associated with the meeting to be rated | string | yes | NULL
+rating_id| a dictionary of users and their rating | JSON object | yes | NULL
+
+<br />
