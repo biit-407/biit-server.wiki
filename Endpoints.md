@@ -554,3 +554,61 @@ duration| how long the meeting lasts | string | yes | NULL
 id| random 64bit string that describes the meeting| JS object| yes | NULL
 
 <br />
+
+## /meeting/pending
+## GET
+
+### Summary of Function
+Gets all meetings associated with the user_id that are pending an invite status
+<br />
+### Request
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+email| the user's email | string | yes | NULL
+token | User token | string | yes | NULL
+
+<br />
+
+### Response
+#### HTTP Response codes
+200,400
+Within data is a **LIST** of the following contained in JS objects: 
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+timestamp| Time for the meeting | string | yes | NULL
+location| Where the meeting takes place | string | yes | NULL
+meettype| How the meeting will happen | string | yes | NULL
+user_list| Who is in the meeting and if they accepted | string | yes | NULL
+duration| how long the meeting lasts | string | yes | NULL
+id| random 64bit string that describes the meeting| JS object| yes | NULL
+
+<br />
+
+## /meeting/upcoming
+## GET
+
+### Summary of Function
+Gets all meetings associated with the user_id that have yet to take place and have been accepted
+<br />
+### Request
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+email| the user's email | string | yes | NULL
+token | User token | string | yes | NULL
+
+<br />
+
+### Response
+#### HTTP Response codes
+200,400
+Within data is a **LIST** of the following contained in JS objects: 
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+timestamp| Time for the meeting | string | yes | NULL
+location| Where the meeting takes place | string | yes | NULL
+meettype| How the meeting will happen | string | yes | NULL
+user_list| Who is in the meeitng and if they accepted | string | yes | NULL
+duration| how long the meeting lasts | string | yes | NULL
+id| random 64bit string that describes the meeting| JS object| yes | NULL
+
+<br />
