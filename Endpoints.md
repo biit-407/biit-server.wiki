@@ -686,6 +686,6 @@ Within data is a **list** of JSON objects containing the follow attributes
 Name | Desc | Type | Required | Default
 --- | --- | --- | --- | --- |
 meeting_id| the 64-bit string associated with the meeting to be rated | string | yes | NULL
-rating_id| a dictionary of users and their rating | JSON object | yes | NULL
+rating_dict| a dictionary of users and their rating | JSON object | yes | NULL
 
 <br />
