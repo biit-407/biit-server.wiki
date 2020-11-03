@@ -664,3 +664,28 @@ meeting_id| the 64-bit string associated with the meeting to be rated | string |
 rating_id| a dictionary of users and their rating | JSON object | yes | NULL
 
 <br />
+
+## /rating/pending
+## GET
+
+### Summary of Function
+Gets the rating objects that need rating.
+<br />
+### Request
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+email| the user's email | string | yes | NULL
+token | User token | string | yes | NULL
+
+<br />
+
+### Response
+#### HTTP Response codes
+200,400
+Within data is a **list** of JSON objects containing the follow attributes
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+meeting_id| the 64-bit string associated with the meeting to be rated | string | yes | NULL
+rating_id| a dictionary of users and their rating | JSON object | yes | NULL
+
+<br />
