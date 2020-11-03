@@ -705,7 +705,7 @@ title | A title describing your feedback | string | True | NULL | "I LOVE this A
 text | The full description of your feedback | string | True | NULL | "this is the best app ever. it should come preloaded on new devices"
 feedback_type | The type of feedback you are sending. potential values are `BUG=0`, `SUGESTION=1`, `USER=2` | int | True | NULL | 1
 feedback_status | The current status of the feedback you sent. `NOT_RESOLVED = 1`, `WILL_BE_RESOLVED = 2`, `WILL_NOT_BE_RESOLVED = 3` `RESOLVED = 4` | int | True | NULL | 1
-token | The authentication token used with this request | string | True | NULL | "thisisanexampletokenthatisinvalidandwillnotwork"
+token | The authentication token used with this request | string | True | NULL | "thisisanexampletoken"
 
 ```HTTP 
 POST /feedback HTTP/1.1
