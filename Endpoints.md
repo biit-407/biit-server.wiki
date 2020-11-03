@@ -379,7 +379,8 @@ user_list| Who is in the meeitng and if they accepted | string | yes | NULL
 duration| how long the meeting lasts | string | yes | NULL
 
 <br />
-## /meeting/<id>/decline
+
+### /meeting/<id>/decline
 ## PUT
 
 ### Summary of Function
