@@ -352,7 +352,7 @@ Name | Desc | Type | Required | Default
 data| File in base64 | string | yes | NULL
 <br />
 
-### /meetup/<id>/accept
+### /meeting/<id>/accept
 ## PUT
 
 ### Summary of Function
@@ -379,7 +379,7 @@ user_list| Who is in the meeitng and if they accepted | string | yes | NULL
 duration| how long the meeting lasts | string | yes | NULL
 
 <br />
-## /meetup/<id>/decline
+## /meeting/<id>/decline
 ## PUT
 
 ### Summary of Function
@@ -407,7 +407,7 @@ duration| how long the meeting lasts | string | yes | NULL
 
 <br />
 
-## /meetup/<id>/venue
+## /meeting/<id>/venue
 ## PUT
 
 ### Summary of Function
@@ -435,7 +435,7 @@ user_list| Who is in the meeitng and if they accepted | string | yes | NULL
 duration| how long the meeting lasts | string | yes | NULL
 
 <br />
-## /meetup/<id>/decline
+## /meeting/<id>/decline
 ## PUT
 
 ### Summary of Function
