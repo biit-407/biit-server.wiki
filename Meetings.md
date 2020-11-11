@@ -1,3 +1,115 @@
+## /meeting
+## POST
+
+### Summary of Function
+Creates a meeting
+<br />
+### Request
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+timestamp | When the meeting will take place | string | yes | NULL
+token | User token | string | yes | NULL
+location | Where the meeting will take place| string| yes | NULL
+meettype | How the meeting will take place| string| yes | NULL
+duration | How long the meeting will go for | int| yes | NULL
+user_list | Who is in the meeting {email(str) : bool}| JS object| yes | NULL
+
+```HTTP 
+POST /meeting HTTP/1.1
+Host: dev-yu3covlh6a-uc.a.run.app
+Content-Type: application/json
+
+{
+    "timestamp": "2341241",
+    "location": "WALC",
+    "meettype": "In-Person",
+    "duration": 30,
+    "user_list": ["sua@purdue.edu", "siyeon@purdue.edu"],
+    "token": "IAMATOKEN"
+}
+
+```
+<br />
+
+### Response
+#### HTTP Response codes
+200,400
+Within data:
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+timestamp| Time for the meeting | string | yes | NULL
+location| Where the meeting takes place | string | yes | NULL
+meettype| How the meeting will happen | string | yes | NULL
+user_list| Who is in the meeting and if they accepted | string | yes | NULL
+duration| how long the meeting lasts | string | yes | NULL
+id| random 64bit string that describes the meeting| JS object| yes | NULL
+
+<br />
+
+## /meeting
+## GET
+
+### Summary of Function
+Retrieves a meeting
+<br />
+### Request
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+id| random 64bit string that describes the meeting| JS object| yes | NULL
+token | User token | string | yes | NULL
+```HTTP 
+GET REQUEST
+
+https://hostname.com/meeting/64charactersofAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA?email=sua@purdue.edu&token=dreamcatcher
+```
+<br />
+
+### Response
+#### HTTP Response codes
+200,400
+Within data:
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+timestamp| Time for the meeting | string | yes | NULL
+location| Where the meeting takes place | string | yes | NULL
+meettype| How the meeting will happen | string | yes | NULL
+user_list| Who is in the meeitng and if they accepted | string | yes | NULL
+duration| how long the meeting lasts | string | yes | NULL
+id| random 64bit string that describes the meeting| JS object| yes | NULL
+
+<br />
+## /meeting/[USER_ID]
+## GET
+
+### Summary of Function
+Gets all meetings associated with the user_id
+<br />
+### Request
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+email| the user's email | string | yes | NULL
+token | User token | string | yes | NULL
+```HTTP 
+GET REQUEST
+
+https://hostname.com/meeting/64charactersofAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/sua@purdue.edu?email=sua@purdue.edu&token=dreamcatcher
+```
+<br />
+
+### Response
+#### HTTP Response codes
+200,400
+Within data is a **LIST** of the following contained in JS objects: 
+Name | Desc | Type | Required | Default
+--- | --- | --- | --- | --- |
+timestamp| Time for the meeting | string | yes | NULL
+location| Where the meeting takes place | string | yes | NULL
+meettype| How the meeting will happen | string | yes | NULL
+user_list| Who is in the meeitng and if they accepted | string | yes | NULL
+duration| how long the meeting lasts | string | yes | NULL
+id| random 64bit string that describes the meeting| JS object| yes | NULL
+
+<br />
 
 ### /meeting/[MEETING_ID]/accept
 ## PUT
@@ -25,7 +137,7 @@ Name | Desc | Type | Required | Default
 timestamp| Time for the meeting | string | yes | NULL
 location| Where the meeting takes place | string | yes | NULL
 meettype| How the meeting will happen | string | yes | NULL
-user_list| Who is in the meeitng and if they accepted | string | yes | NULL
+user_list| Who is in the meeting and if they accepted | string | yes | NULL
 duration| how long the meeting lasts | string | yes | NULL
 
 <br />
@@ -95,119 +207,6 @@ user_list| Who is in the meeting and if they accepted | string | yes | NULL
 duration| how long the meeting lasts | string | yes | NULL
 <br />
 
-## /meeting
-## POST
-
-### Summary of Function
-Creates a meeting
-<br />
-### Request
-Name | Desc | Type | Required | Default
---- | --- | --- | --- | --- |
-timestamp | When the meeting will take place | string | yes | NULL
-token | User token | string | yes | NULL
-location | Where the meeting will take place| string| yes | NULL
-meettype | How the meeting will take place| string| yes | NULL
-duration | How long the meeting will go for | int| yes | NULL
-user_list | Who is in the meeting {email(str) : bool}| JS object| yes | NULL
-
-```HTTP 
-POST /meeting HTTP/1.1
-Host: dev-yu3covlh6a-uc.a.run.app
-Content-Type: application/json
-
-{
-    "timestamp": "2341241",
-    "location": "WALC",
-    "meettype": "In-Person",
-    "duration": 30,
-    "user_list": ["sua@purdue.edu", "siyeon@purdue.edu"],
-    "token": "IAMATOKEN"
-}
-
-```
-<br />
-
-### Response
-#### HTTP Response codes
-200,400
-Within data:
-Name | Desc | Type | Required | Default
---- | --- | --- | --- | --- |
-timestamp| Time for the meeting | string | yes | NULL
-location| Where the meeting takes place | string | yes | NULL
-meettype| How the meeting will happen | string | yes | NULL
-user_list| Who is in the meeitng and if they accepted | string | yes | NULL
-duration| how long the meeting lasts | string | yes | NULL
-id| random 64bit string that describes the meeting| JS object| yes | NULL
-
-<br />
-
-## /meeting
-## GET
-
-### Summary of Function
-Retrieves a meeting
-<br />
-### Request
-Name | Desc | Type | Required | Default
---- | --- | --- | --- | --- |
-id| random 64bit string that describes the meeting| JS object| yes | NULL
-token | User token | string | yes | NULL
-```HTTP 
-GET REQUEST
-
-https://hostname.com/meeting/64charactersofAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA?email=sua@purdue.edu&token=dreamcatcher
-```
-<br />
-
-### Response
-#### HTTP Response codes
-200,400
-Within data:
-Name | Desc | Type | Required | Default
---- | --- | --- | --- | --- |
-timestamp| Time for the meeting | string | yes | NULL
-location| Where the meeting takes place | string | yes | NULL
-meettype| How the meeting will happen | string | yes | NULL
-user_list| Who is in the meeitng and if they accepted | string | yes | NULL
-duration| how long the meeting lasts | string | yes | NULL
-id| random 64bit string that describes the meeting| JS object| yes | NULL
-
-<br />
-
-## /meeting/[USER_ID]
-## GET
-
-### Summary of Function
-Gets all meetings associated with the user_id
-<br />
-### Request
-Name | Desc | Type | Required | Default
---- | --- | --- | --- | --- |
-email| the user's email | string | yes | NULL
-token | User token | string | yes | NULL
-```HTTP 
-GET REQUEST
-
-https://hostname.com/meeting/64charactersofAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/sua@purdue.edu?email=sua@purdue.edu&token=dreamcatcher
-```
-<br />
-
-### Response
-#### HTTP Response codes
-200,400
-Within data is a **LIST** of the following contained in JS objects: 
-Name | Desc | Type | Required | Default
---- | --- | --- | --- | --- |
-timestamp| Time for the meeting | string | yes | NULL
-location| Where the meeting takes place | string | yes | NULL
-meettype| How the meeting will happen | string | yes | NULL
-user_list| Who is in the meeitng and if they accepted | string | yes | NULL
-duration| how long the meeting lasts | string | yes | NULL
-id| random 64bit string that describes the meeting| JS object| yes | NULL
-
-<br />
 
 ## /meeting/pending
 ## GET
