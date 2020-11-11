@@ -1,5 +1,5 @@
 
-### /meeting/[ID]/accept
+### /meeting/[MEETING_ID]/accept
 ## PUT
 
 ### Summary of Function
@@ -30,7 +30,7 @@ duration| how long the meeting lasts | string | yes | NULL
 
 <br />
 
-### /meeting/<id>/decline
+### /meeting/[MEETING_ID]/decline
 ## PUT
 
 ### Summary of Function
@@ -63,7 +63,7 @@ duration| how long the meeting lasts | string | yes | NULL
 
 <br />
 
-## /meeting/<id>/venue
+## /meeting/[MEETING_ID]/venue
 ## PUT
 
 ### Summary of Function
@@ -154,7 +154,11 @@ Name | Desc | Type | Required | Default
 --- | --- | --- | --- | --- |
 id| random 64bit string that describes the meeting| JS object| yes | NULL
 token | User token | string | yes | NULL
+```HTTP 
+GET REQUEST
 
+https://hostname.com/meeting/64charactersofAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA?email=sua@purdue.edu&token=dreamcatcher
+```
 <br />
 
 ### Response
@@ -172,7 +176,7 @@ id| random 64bit string that describes the meeting| JS object| yes | NULL
 
 <br />
 
-## /meeting/[user_id]
+## /meeting/[USER_ID]
 ## GET
 
 ### Summary of Function
@@ -183,7 +187,11 @@ Name | Desc | Type | Required | Default
 --- | --- | --- | --- | --- |
 email| the user's email | string | yes | NULL
 token | User token | string | yes | NULL
+```HTTP 
+GET REQUEST
 
+https://hostname.com/meeting/64charactersofAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/sua@purdue.edu?email=sua@purdue.edu&token=dreamcatcher
+```
 <br />
 
 ### Response
@@ -212,7 +220,11 @@ Name | Desc | Type | Required | Default
 --- | --- | --- | --- | --- |
 email| the user's email | string | yes | NULL
 token | User token | string | yes | NULL
+```HTTP 
+GET REQUEST
 
+https://hostname.com/meeting/64charactersofAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/pending?email=sua@purdue.edu&token=dreamcatcher
+```
 <br />
 
 ### Response
@@ -241,9 +253,11 @@ Name | Desc | Type | Required | Default
 --- | --- | --- | --- | --- |
 email| the user's email | string | yes | NULL
 token | User token | string | yes | NULL
+```HTTP 
+GET REQUEST
 
-<br />
-
+https://hostname.com/meeting/64charactersofAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/upcoming?email=sua@purdue.edu&token=dreamcatcher
+```
 ### Response
 #### HTTP Response codes
 200,400
