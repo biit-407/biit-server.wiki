@@ -40,9 +40,19 @@ Name | Desc | Type | Required | Default
 timestamp| Time for the meeting | string | yes | NULL
 location| Where the meeting takes place | string | yes | NULL
 meettype| How the meeting will happen | string | yes | NULL
-user_list| Who is in the meeting and if they accepted | string | yes | NULL
+user_list| Who is in the meeting and if they accepted | JSON | yes | NULL
 duration| how long the meeting lasts | string | yes | NULL
-id| random 64bit string that describes the meeting| JS object| yes | NULL
+id| random 64bit string that describes the meeting| string | yes | NULL
+```json
+"data":{
+    "timestamp": "2341241",
+    "location": "WALC",
+    "meettype": "In-Person",
+    "user_list": {"sua@purdue.edu": 0, "siyeon@purdue.edu": 0},
+    "duration": 30,
+    "id": "64charactersofAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+}
+```
 
 <br />
 
@@ -62,7 +72,6 @@ GET REQUEST
 
 https://hostname.com/meeting/64charactersofAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA?email=sua@purdue.edu&token=dreamcatcher
 ```
-<br />
 
 ### Response
 #### HTTP Response codes
@@ -73,9 +82,20 @@ Name | Desc | Type | Required | Default
 timestamp| Time for the meeting | string | yes | NULL
 location| Where the meeting takes place | string | yes | NULL
 meettype| How the meeting will happen | string | yes | NULL
-user_list| Who is in the meeitng and if they accepted | string | yes | NULL
+user_list| Who is in the meeting and if they accepted | JSON | yes | NULL
 duration| how long the meeting lasts | string | yes | NULL
-id| random 64bit string that describes the meeting| JS object| yes | NULL
+id| random 64bit string that describes the meeting| string | yes | NULL]
+
+```json
+"data":{
+    "timestamp": "2341241",
+    "location": "WALC",
+    "meettype": "In-Person",
+    "user_list": {"sua@purdue.edu": 1, "siyeon@purdue.edu": 1},
+    "duration": 30,
+    "id": "64charactersofAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+}
+```
 
 <br />
 ## /meeting/[USER_ID]
@@ -105,11 +125,19 @@ Name | Desc | Type | Required | Default
 timestamp| Time for the meeting | string | yes | NULL
 location| Where the meeting takes place | string | yes | NULL
 meettype| How the meeting will happen | string | yes | NULL
-user_list| Who is in the meeitng and if they accepted | string | yes | NULL
+user_list| Who is in the meeting and if they accepted | JSON | yes | NULL
 duration| how long the meeting lasts | string | yes | NULL
-id| random 64bit string that describes the meeting| JS object| yes | NULL
-
-<br />
+id| random 64bit string that describes the meeting| string| yes | NULL
+```json
+"data":{
+    "timestamp": "2341241",
+    "location": "WALC",
+    "meettype": "In-Person",
+    "user_list": {"sua@purdue.edu": 0, "siyeon@purdue.edu": 0},
+    "duration": 30,
+    "id": "64charactersofAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+}
+```
 
 ### /meeting/[MEETING_ID]/accept
 ## PUT
@@ -137,10 +165,19 @@ Name | Desc | Type | Required | Default
 timestamp| Time for the meeting | string | yes | NULL
 location| Where the meeting takes place | string | yes | NULL
 meettype| How the meeting will happen | string | yes | NULL
-user_list| Who is in the meeting and if they accepted | string | yes | NULL
+user_list| Who is in the meeting and if they accepted | JSON | yes | NULL
 duration| how long the meeting lasts | string | yes | NULL
-
-<br />
+id| random 64bit string that describes the meeting| string| yes | NULL
+```json
+"data":{
+    "timestamp": "2341241",
+    "location": "WALC",
+    "meettype": "In-Person",
+    "user_list": {"sua@purdue.edu": 1, "siyeon@purdue.edu": 0},
+    "duration": 30,
+    "id": "64charactersofAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+}
+```
 
 ### /meeting/[MEETING_ID]/decline
 ## PUT
@@ -170,10 +207,19 @@ Name | Desc | Type | Required | Default
 timestamp| Time for the meeting | string | yes | NULL
 location| Where the meeting takes place | string | yes | NULL
 meettype| How the meeting will happen | string | yes | NULL
-user_list| Who is in the meeitng and if they accepted | string | yes | NULL
+user_list| Who is in the meeting and if they accepted | JSON | yes | NULL
 duration| how long the meeting lasts | string | yes | NULL
-
-<br />
+id| random 64bit string that describes the meeting| string| yes | NULL
+```json
+"data":{
+    "timestamp": "2341241",
+    "location": "WALC",
+    "meettype": "In-Person",
+    "user_list": {"sua@purdue.edu": -1, "siyeon@purdue.edu": 1},
+    "duration": 30,
+    "id": "64charactersofAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+}
+```
 
 ## /meeting/[MEETING_ID]/venue
 ## PUT
@@ -203,9 +249,19 @@ Name | Desc | Type | Required | Default
 timestamp| Time for the meeting | string | yes | NULL
 location| Where the meeting takes place | string | yes | NULL
 meettype| How the meeting will happen | string | yes | NULL
-user_list| Who is in the meeting and if they accepted | string | yes | NULL
+user_list| Who is in the meeting and if they accepted | JSON | yes | NULL
 duration| how long the meeting lasts | string | yes | NULL
-<br />
+id| random 64bit string that describes the meeting| string| yes | NULL
+```json
+"data":{
+    "timestamp": "2341241",
+    "location": "WALC",
+    "meettype": "In-Person",
+    "user_list": {"sua@purdue.edu": 1, "siyeon@purdue.edu": 1},
+    "duration": 30,
+    "id": "64charactersofAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+}
+```
 
 
 ## /meeting/pending
@@ -222,7 +278,7 @@ token | User token | string | yes | NULL
 ```HTTP 
 GET REQUEST
 
-https://hostname.com/meeting/64charactersofAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/pending?email=sua@purdue.edu&token=dreamcatcher
+https://hostname.com/meeting/pending?email=sua@purdue.edu&token=dreamcatcher
 ```
 <br />
 
@@ -235,11 +291,29 @@ Name | Desc | Type | Required | Default
 timestamp| Time for the meeting | string | yes | NULL
 location| Where the meeting takes place | string | yes | NULL
 meettype| How the meeting will happen | string | yes | NULL
-user_list| Who is in the meeting and if they accepted | string | yes | NULL
+user_list| Who is in the meeting and if they accepted | JSON | yes | NULL
 duration| how long the meeting lasts | string | yes | NULL
 id| random 64bit string that describes the meeting| JS object| yes | NULL
-
-<br />
+```json
+"data":[
+    {
+        "timestamp": "2341241",
+        "location": "WALC",
+        "meettype": "In-Person",
+        "user_list": {"sua@purdue.edu": 0, "siyeon@purdue.edu": 1},
+        "duration": 30,
+        "id": "64charactersofAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    },
+    {
+        "timestamp": "132412341",
+        "location": "WALC",
+        "meettype": "In-Person",
+        "user_list": {"sua@purdue.edu": 0, "siyeon@purdue.edu": 1},
+        "duration": 30,
+        "id": "64charactersofAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH"
+    }
+]
+```
 
 ## /meeting/upcoming
 ## GET
@@ -266,8 +340,26 @@ Name | Desc | Type | Required | Default
 timestamp| Time for the meeting | string | yes | NULL
 location| Where the meeting takes place | string | yes | NULL
 meettype| How the meeting will happen | string | yes | NULL
-user_list| Who is in the meeitng and if they accepted | string | yes | NULL
+user_list| Who is in the meeting and if they accepted | JSON | yes | NULL
 duration| how long the meeting lasts | string | yes | NULL
 id| random 64bit string that describes the meeting| JS object| yes | NULL
-
-<br />
+```json
+"data":[
+    {
+        "timestamp": "2341241",
+        "location": "WALC",
+        "meettype": "In-Person",
+        "user_list": {"sua@purdue.edu": 1, "siyeon@purdue.edu": 1},
+        "duration": 30,
+        "id": "64charactersofAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    },
+    {
+        "timestamp": "132412341",
+        "location": "WALC",
+        "meettype": "In-Person",
+        "user_list": {"sua@purdue.edu": 1, "siyeon@purdue.edu": 1},
+        "duration": 30,
+        "id": "64charactersofAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH"
+    }
+]
+```
