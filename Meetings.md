@@ -33,7 +33,11 @@ Content-Type: application/json
 
 ### Response
 #### HTTP Response codes
-200,400
+Code | Desc
+--- | --- |
+`200` | Meeting successfully created
+`400` | Error in creating a unique ID for the new record, meeting creation failed.
+
 Within data:
 Name | Desc | Type | Required | Default
 --- | --- | --- | --- | --- |
@@ -75,7 +79,10 @@ https://hostname.com/meeting/64charactersofAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 
 ### Response
 #### HTTP Response codes
-200,400
+Code | Desc
+--- | --- |
+`200` | Meeting successfully retrieved
+`400` | Meeting not found in the databse
 Within data:
 Name | Desc | Type | Required | Default
 --- | --- | --- | --- | --- |
@@ -118,7 +125,11 @@ https://hostname.com/meeting/64charactersofAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 
 ### Response
 #### HTTP Response codes
-200,400
+Code | Desc
+--- | --- |
+`200` | Meetings successfully retrieved
+`400` | Username not found in the database
+
 Within data is a **LIST** of the following contained in JS objects: 
 Name | Desc | Type | Required | Default
 --- | --- | --- | --- | --- |
@@ -158,7 +169,13 @@ https://hostname.com/meeting/64charactersofAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 
 ### Response
 #### HTTP Response codes
-200,400
+Code | Desc
+--- | --- |
+`200` | Meeting successfully updated
+`400` | Could not find meeting in database
+`401` | User not authorized to update this meeting
+`500` | Error in updating meeting in the database
+
 Within data:
 Name | Desc | Type | Required | Default
 --- | --- | --- | --- | --- |
@@ -200,7 +217,13 @@ https://hostname.com/meeting/64charactersofAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 
 ### Response
 #### HTTP Response codes
-200,400
+Code | Desc
+--- | --- |
+`200` | Meeting successfully updated
+`400` | Could not find meeting in database
+`401` | User not authorized to update this meeting
+`500` | Error in updating meeting in the database
+
 Within data:
 Name | Desc | Type | Required | Default
 --- | --- | --- | --- | --- |
@@ -242,7 +265,13 @@ https://hostname.com/meeting/64charactersofAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 
 ### Response
 #### HTTP Response codes
-200,400
+Code | Desc
+--- | --- |
+`200` | Meeting successfully updated
+`400` | Could not find meeting in database
+`401` | User not authorized to update this meeting
+`500` | Error in updating meeting in the database
+
 Within data:
 Name | Desc | Type | Required | Default
 --- | --- | --- | --- | --- |
@@ -284,7 +313,11 @@ https://hostname.com/meeting/pending?email=sua@purdue.edu&token=dreamcatcher
 
 ### Response
 #### HTTP Response codes
-200,400
+Code | Desc
+--- | --- |
+`200` | Meeting successfully updated
+`400` | Could not find user in the database
+
 Within data is a **LIST** of the following contained in JS objects: 
 Name | Desc | Type | Required | Default
 --- | --- | --- | --- | --- |
@@ -333,7 +366,11 @@ https://hostname.com/meeting/64charactersofAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 ```
 ### Response
 #### HTTP Response codes
-200,400
+Code | Desc
+--- | --- |
+`200` | Meeting successfully updated
+`400` | Could not find user in the database
+
 Within data is a **LIST** of the following contained in JS objects: 
 Name | Desc | Type | Required | Default
 --- | --- | --- | --- | --- |
