@@ -11,7 +11,11 @@ Name | Desc | Type | Required | Default
 meeting_id| the 64-bit string associated with the meeting to be rated | string | yes | NULL
 token | User token | string | yes | NULL
 
-<br />
+```
+Example Request
+
+https://hostname.com?meeting_id=<MEETING_ID>&token=<TOKEN>
+```
 
 ### Response
 #### HTTP Response codes
@@ -22,8 +26,8 @@ Name | Desc | Type | Required | Default
 meeting_id| the 64-bit string associated with the meeting to be rated | string | yes | NULL
 rating_dict| a dictionary of users and their rating | JSON object | yes | NULL
 
-```JSON
-{
+```json
+"data": {
   "meeting_id": "1213984712309847120938740129o3",
   "rating_dict": {
     "chen2485@purdue.edu": 5
@@ -47,6 +51,20 @@ user| the user's email | string | yes | NULL
 rating| the **_integer_** rating of the meeting| int | yes | NULL
 token | User token | string | yes | NULL
 
+```HTTP 
+POST /rating HTTP/1.1
+Host: dev-yu3covlh6a-uc.a.run.app
+Content-Type: application/json
+
+{
+    "meeting_id":"64charactersofAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "user":"sua@purdue.edu",
+    "rating": 5,
+    "token": "token_example"
+}
+
+```
+
 <br />
 
 ### Response
@@ -59,10 +77,10 @@ meeting_id| the 64-bit string associated with the meeting to be rated | string |
 rating_dict| a dictionary of users and their rating | JSON object | yes | NULL
 
 ```JSON
-{
-  "meeting_id": "1213984712309847120938740129o3",
+"data": {
+  "meeting_id": "64charactersofAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
   "rating_dict": {
-    "chen2485@purdue.edu": 5
+    "sua@purdue.edu": 5
   }
 }
 ```
@@ -80,8 +98,11 @@ Name | Desc | Type | Required | Default
 --- | --- | --- | --- | --- |
 email| the user's email | string | yes | NULL
 token | User token | string | yes | NULL
+```
+Example Request
 
-<br />
+https://hostname.com?email=sua@purdue.edu&token=dreamcatcher
+```
 
 ### Response
 #### HTTP Response codes
@@ -93,17 +114,17 @@ meeting_id| the 64-bit string associated with the meeting to be rated | string |
 rating_dict| a dictionary of users and their rating | JSON object | yes | NULL
 
 ```JSON
-[
+"data": [
   {
-    "meeting_id": "1213984712309847120938740129o3",
+    "meeting_id": "64charactersofAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
     "rating_dict": {
-      "chen2485@purdue.edu": -1
+      "sua@purdue.edu": -1
     }
   },
   {
-    "meeting_id": "1234123412341223",
+    "meeting_id": "64charactersofAGHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH",
     "rating_dict": {
-      "chen2485@purdue.edu": -1
+      "sua@purdue.edu": -1
     }
   }
 ]
