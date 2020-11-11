@@ -19,8 +19,12 @@ https://hostname.com?meeting_id=<MEETING_ID>&token=<TOKEN>
 
 ### Response
 #### HTTP Response codes
-200,400
-Within data is a js object containing the following
+Code | Desc
+--- | --- |
+`200` | Rating was successfully retrieved
+`400` | Could not find the meeting
+
+Within data is a JSON object containing the following
 Name | Desc | Type | Required | Default
 --- | --- | --- | --- | --- |
 meeting_id| the 64-bit string associated with the meeting to be rated | string | yes | NULL
@@ -69,7 +73,11 @@ Content-Type: application/json
 
 ### Response
 #### HTTP Response codes
-200,400
+Code | Desc
+--- | --- |
+`200` | Rating was successfully created
+`400` | Could not create the meeting
+
 Within data is a JS object containing the following
 Name | Desc | Type | Required | Default
 --- | --- | --- | --- | --- |
@@ -106,7 +114,11 @@ https://hostname.com?email=sua@purdue.edu&token=dreamcatcher
 
 ### Response
 #### HTTP Response codes
-200,400
+Code | Desc
+--- | --- |
+`200` | Ratings were successfully retrieved
+`400` | Could not find the user
+
 Within data is a **list** of JSON objects containing the follow attributes
 Name | Desc | Type | Required | Default
 --- | --- | --- | --- | --- |
