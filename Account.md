@@ -200,6 +200,10 @@ Handles the delete of the user in the database
 | token | User oauth token | string | yes      | NULL    |
 
 <br />
+```HTTP
+DELETE /account
+https://hostname.com/account/?email=sua@purdue.edu&token=dreamcatcher
+```
 
 ### Response
 
