@@ -199,7 +199,6 @@ Handles the delete of the user in the database
 | email | User's Email     | string | yes      | NULL    |
 | token | User oauth token | string | yes      | NULL    |
 
-<br />
 ```HTTP
 DELETE /account
 https://hostname.com/account/?email=sua@purdue.edu&token=dreamcatcher
