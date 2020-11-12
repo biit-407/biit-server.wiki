@@ -11,10 +11,10 @@
 ***
 
 ### [Endpoints](https://github.com/biit-407/biit-server/wiki/Endpoints) ###
+- **[Account](https://github.com/biit-407/biit-server/wiki/Account)**
 - **[Feedback](https://github.com/biit-407/biit-server/wiki/Feedback)**
 - **[Meetings](https://github.com/biit-407/biit-server/wiki/Meetings)**
 - **[Models](https://github.com/biit-407/biit-server/wiki/Models)**
 - **[Rating](https://github.com/biit-407/biit-server/wiki/Rating)**
-- **[Account](https://github.com/biit-407/biit-server/wiki/Account)**
 
 ***
