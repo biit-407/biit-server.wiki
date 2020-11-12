@@ -1,11 +1,12 @@
 - [Home](https://github.com/biit-407/biit-server/wiki)
-- [Account](https://github.com/biit-407/biit-server/wiki/Account)
 - [Adding New Endpoints](https://github.com/biit-407/biit-server/wiki/Adding-New-Endpoints)
 - [Database Management](https://github.com/biit-407/biit-server/wiki/Database-Management)
 - [Documenting Endpoints](https://github.com/biit-407/biit-server/wiki/Documenting-Endpoints)
-- [Endpoints](https://github.com/biit-407/biit-server/wiki/Endpoints)
+- [Testing Endpoints](https://github.com/biit-407/biit-server/wiki/Testing-Endpoints)
+
+**[Endpoints](https://github.com/biit-407/biit-server/wiki/Endpoints)**
 - [Feedback](https://github.com/biit-407/biit-server/wiki/Feedback)
 - [Meetings](https://github.com/biit-407/biit-server/wiki/Meetings)
 - [Models](https://github.com/biit-407/biit-server/wiki/Models)
 - [Rating](https://github.com/biit-407/biit-server/wiki/Rating)
-- [Testing Endpoints](https://github.com/biit-407/biit-server/wiki/Testing-Endpoints)
+- [Account](https://github.com/biit-407/biit-server/wiki/Account)
