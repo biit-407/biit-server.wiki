@@ -14,6 +14,7 @@
 - **[Account](https://github.com/biit-407/biit-server/wiki/Account)**
 - **[Ban](https://github.com/biit-407/biit-server/wiki/Ban)**
 - **[Community](https://github.com/biit-407/biit-server/wiki/Community)**
+  - **[Join](https://github.com/biit-407/biit-server/wiki/Join-Community)**
 - **[Feedback](https://github.com/biit-407/biit-server/wiki/Feedback)**
 - **[Meetings](https://github.com/biit-407/biit-server/wiki/Meetings)**
 - **[Models](https://github.com/biit-407/biit-server/wiki/Models)**
