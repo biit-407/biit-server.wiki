@@ -15,4 +15,5 @@ Welcome to the biit-server wiki!
 - **[Feedback](https://github.com/biit-407/biit-server/wiki/Feedback)**
 - **[Meetings](https://github.com/biit-407/biit-server/wiki/Meetings)**
 - **[Models](https://github.com/biit-407/biit-server/wiki/Models)**
+- **[Profile](https://github.com/biit-407/biit-server/wiki/Profile)**
 - **[Rating](https://github.com/biit-407/biit-server/wiki/Rating)**
