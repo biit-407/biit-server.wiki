@@ -1,23 +1,5 @@
 Find here the current progress of endpoints:
 
-## /community/<community>/join
-## POST
-
-### Summary of Function
-Adds a user to a community
-<br />
-### Request
-Name | Desc | Type | Required | Default
---- | --- | --- | --- | --- |
-email | user email | string | yes | NULL
-token| User token | string | yes | NULL
-
-<br />
-
-### Response
-#### HTTP Response codes
-200,400
-<br />
 ## /community/<community>/leave
 ## POST
 
