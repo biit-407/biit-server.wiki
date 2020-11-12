@@ -1,47 +1,5 @@
 Find here the current progress of endpoints:
 
-## /ban (REQUIRES AUTH)
-## POST
-
-### Summary of Function
-Bans a user from a given community
-<br />
-
-### Request
-Name | Desc | Type | Required | Default
---- | --- | --- | --- | --- |
-banner | Banning User | string | yes | NULL
-bannee| User to be banned | string | yes | NULL
-community| Name of Community | string | yes | NULL
-token| User token | string | yes | NULL
-
-<br />
-
-### Response
-#### HTTP Response codes
-200,400
-<br />
-## PUT
-
-### Summary of Function
-Unbans a user from a given community
-<br />
-
-### Request
-Name | Desc | Type | Required | Default
---- | --- | --- | --- | --- |
-banner | Banning User | string | yes | NULL
-bannee| User to be banned | string | yes | NULL
-community| Name of Community | string | yes | NULL
-token| User token | string | yes | NULL
-
-<br />
-
-### Response
-#### HTTP Response codes
-200,400
-<br />
-
 ## /community
 ## POST
 
