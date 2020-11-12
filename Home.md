@@ -8,6 +8,7 @@ Welcome to the biit-server wiki!
 
 ### [Endpoints](https://github.com/biit-407/biit-server/wiki/Endpoints) ###
 - **[Account](https://github.com/biit-407/biit-server/wiki/Account)**
+- **[Ban](https://github.com/biit-407/biit-server/wiki/Ban)**
 - **[Feedback](https://github.com/biit-407/biit-server/wiki/Feedback)**
 - **[Meetings](https://github.com/biit-407/biit-server/wiki/Meetings)**
 - **[Models](https://github.com/biit-407/biit-server/wiki/Models)**
