@@ -114,7 +114,7 @@ Updates Community Information
 Name | Desc | Type | Required | Default | Example
 --- | --- | --- | --- | --- | --- | 
 name | community name | string | yes | NULL | "Team 2"
-email | user email | string | yes | NULL | "team2@mail.com"
+email | user email of an admin in the community | string | yes | NULL | "team2@mail.com"
 updateFields| fields to update (see below) | dict| yes | NULL | `{"codeofconduct": "we making changes", "meettype": "online"}`
 token| User token | string | yes | NULL | "yepthisisavalidtoken"
 
