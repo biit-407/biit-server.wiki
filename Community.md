@@ -107,6 +107,48 @@ token| User token | string | yes | NULL | "reddit"
 }
 ```
 
+# `/community/all`
+## GET
+Gets all communities
+<br />
+
+### Request
+Name | Desc | Type | Required | Default | Example
+--- | --- | --- | --- | --- | --- |
+email| User Email | string | yes | NULL | "purdue@purdue.edu"
+token| User token | string | yes | NULL | "nosnhoj"
+
+```HTTP
+GET /community/all HTTP/1.1
+Host: dev-yu3covlh6a-uc.a.run.app
+Content-Type: application/json
+Content-Length: 283
+
+{
+    "email":"purdue@purdue.edu"
+    "token":"goddammitsummer"
+}
+```
+
+### Response
+#### HTTP Response codes
+| Code | Description
+| --- | --- |
+| `200` | Commnuities Received
+| `400` | invalid input was sent in request
+
+A successful response will have a list containing the following attributes under the `data` field
+
+Name | Desc | Type | Always Present | Default | Example
+--- | --- | --- | --- | --- | ---|
+name | community name | string | yes | NULL | "r/ipromisethisisntaredditknockoff"
+codeofconduct | Communities code of conduct  | string | yes | NULL | "just be chill bro"
+Admins| Admins of community | dict| yes | NULL | ["K4renKill3r" , "notaninternettroll"]
+Members| Members in community | dict| yes | NULL | ["unsuspiciousperson3", "stepsister"]
+mpm| Members per Meetup | int| yes | NULL | 4
+meettype| Meeting Type | string | yes | NULL | "online"
+token| User token | string | yes | NULL | "reddit"
+
 ## PUT
 Updates Community Information
 
